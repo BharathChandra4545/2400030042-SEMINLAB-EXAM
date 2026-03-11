@@ -1,0 +1,6 @@
+target/
+.settings/
+
+# OS/editor noise
+Thumbs.db
+.DS_Store
